@@ -1,5 +1,7 @@
 # Atelier Pictural
 
+> **Démo en ligne :** https://achillenr.github.io/atelier-peinture/
+
 Moteur de peinture et de dessin procédural côté client écrit en TypeScript et React 19. L'application analyse une image source, planifie une séquence déterministe de coups de pinceau guidés par le champ tangent des contours (*Edge Tangent Flow*) et simule le dépôt de pigments sur une surface texturée dans un Web Worker dédié.
 
 ## Fonctionnalités
