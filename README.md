@@ -31,36 +31,26 @@ atelier-peinture/
 │   └── worker/              # Web Worker de rendu et protocole de messages
 ├── package.json
 ├── vite.config.ts
-└── vitest.config.ts
+├── vitest.config.ts
+└── Makefile
 ```
 
 ## Prérequis
 
 - Node.js 20+ et npm
 
-## Installation et utilisation
+## Commandes
 
-```bash
-npm install
-npm run dev
-```
-
-Ouvrir ensuite l'URL affichée par Vite (par défaut `http://localhost:5173`).
-
-### Build de production
-
-```bash
-npm run build
-npm run preview
-```
-
-### Tests unitaires et pipeline
-
-```bash
-npm test
-```
-
-La suite Vitest (23 tests) valide les conversions CIELAB, l'analyse ETF/guidage, le comportement des outils physiques, le déterminisme par graine, la convergence perceptuelle $\Delta E$, les styles Manga et l'export SVG.
+| Action | Via `Makefile` | Commande directe |
+| :--- | :--- | :--- |
+| Afficher l'aide | `make help` | — |
+| Installer les dépendances | `make install` | `npm ci` |
+| Lancer en développement | `make dev` | `npm run dev` |
+| Build de production | `make build` | `npm run build` |
+| Prévisualiser le build | `make preview` | `npm run preview` |
+| Exécuter les 23 tests Vitest | `make test` | `npm test` |
+| Vérification TypeScript | `make typecheck` | `npm run typecheck` |
+| Nettoyer `dist/` | `make clean` | — |
 
 ## Licence
 
